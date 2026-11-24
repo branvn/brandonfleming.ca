@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-17",
+  "updated": "2026-11-24",
   "source": "City of Vancouver open data, issued building permits",
   "source_url": "https://opendata.vancouver.ca/explore/dataset/issued-building-permits/",
   "in_force": "2023-10-17",
   "filter": "typeofwork = 'New Building' AND search(projectdescription, \"multiplex\")",
-  "total_since_in_force": 650,
-  "per_year": 210.7,
+  "total_since_in_force": 665,
+  "per_year": 214.2,
   "city_expectation_per_year": 150,
   "first_permit_month": "2024-06",
   "years": [
@@ -39,7 +39,7 @@
     },
     {
       "year": "2026",
-      "permits": 262
+      "permits": 277
     }
   ],
   "months": [
@@ -161,7 +161,7 @@
     },
     {
       "month": "2026-11",
-      "permits": 16
+      "permits": 31
     }
   ],
   "areas": [
@@ -175,11 +175,11 @@
     },
     {
       "area": "Kerrisdale",
-      "permits": 55
+      "permits": 61
     },
     {
       "area": "Dunbar-Southlands",
-      "permits": 49
+      "permits": 54
     },
     {
       "area": "Renfrew-Collingwood",
@@ -194,11 +194,11 @@
       "permits": 42
     },
     {
-      "area": "Shaughnessy",
-      "permits": 39
+      "area": "Sunset",
+      "permits": 41
     },
     {
-      "area": "Sunset",
+      "area": "Shaughnessy",
       "permits": 39
     },
     {
@@ -215,7 +215,7 @@
     },
     {
       "area": "Kitsilano",
-      "permits": 24
+      "permits": 26
     },
     {
       "area": "Marpole",
@@ -234,26 +234,26 @@
       "permits": 3
     }
   ],
-  "projects_since_in_force": 373,
-  "projects_per_year": 120.9,
+  "projects_since_in_force": 381,
+  "projects_per_year": 122.7,
   "last_full_year": {
     "year": "2025",
     "projects": 182,
     "homes": 727
   },
-  "homes_since_in_force": 1443,
+  "homes_since_in_force": 1466,
   "homes_by_size": [
     {
       "size": "3",
-      "projects": 124
+      "projects": 127
     },
     {
       "size": "4",
-      "projects": 148
+      "projects": 149
     },
     {
       "size": "5",
-      "projects": 27
+      "projects": 28
     },
     {
       "size": "6",
@@ -264,7 +264,7 @@
       "projects": 6
     }
   ],
-  "partial_projects": 26,
+  "partial_projects": 29,
   "oversize_projects": 1,
   "homes_read_share": 1.0,
   "project_years": [
@@ -305,8 +305,8 @@
     },
     {
       "year": "2026",
-      "projects": 160,
-      "running_total": 373
+      "projects": 168,
+      "running_total": 381
     }
   ],
   "project_months": [
@@ -428,7 +428,7 @@
     },
     {
       "month": "2026-11",
-      "projects": 9
+      "projects": 17
     }
   ],
   "project_rule": {
@@ -443,5 +443,12 @@
     "Daily Hive",
     "The Tyee"
   ],
-  "news": []
+  "news": [
+    {
+      "title": "B.C. Conservatives give two ministers housing roles as NDP and Greens criticize shakeup",
+      "url": "https://dailyhive.com/urbanized/cathie-ounsted-zeeshan-wahal-bc-housing-ministers-cabinet",
+      "outlet": "Daily Hive",
+      "date": "2026-11-21"
+    }
+  ]
 }
