@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "source": "City of Vancouver open data, issued building permits",
   "source_url": "https://opendata.vancouver.ca/explore/dataset/issued-building-permits/",
   "in_force": "2023-10-17",
   "filter": "typeofwork = 'New Building' AND search(projectdescription, \"multiplex\")",
-  "total_since_in_force": 665,
-  "per_year": 214.2,
+  "total_since_in_force": 675,
+  "per_year": 216.1,
   "city_expectation_per_year": 150,
   "first_permit_month": "2024-06",
   "years": [
@@ -39,7 +39,7 @@
     },
     {
       "year": "2026",
-      "permits": 277
+      "permits": 287
     }
   ],
   "months": [
@@ -161,13 +161,13 @@
     },
     {
       "month": "2026-11",
-      "permits": 31
+      "permits": 41
     }
   ],
   "areas": [
     {
       "area": "Hastings-Sunrise",
-      "permits": 105
+      "permits": 111
     },
     {
       "area": "Kensington-Cedar Cottage",
@@ -190,12 +190,12 @@
       "permits": 43
     },
     {
-      "area": "Victoria-Fraserview",
+      "area": "Sunset",
       "permits": 42
     },
     {
-      "area": "Sunset",
-      "permits": 41
+      "area": "Victoria-Fraserview",
+      "permits": 42
     },
     {
       "area": "Shaughnessy",
@@ -211,7 +211,7 @@
     },
     {
       "area": "West Point Grey",
-      "permits": 30
+      "permits": 31
     },
     {
       "area": "Kitsilano",
@@ -219,7 +219,7 @@
     },
     {
       "area": "Marpole",
-      "permits": 23
+      "permits": 25
     },
     {
       "area": "Oakridge",
@@ -234,22 +234,22 @@
       "permits": 3
     }
   ],
-  "projects_since_in_force": 381,
-  "projects_per_year": 122.7,
+  "projects_since_in_force": 387,
+  "projects_per_year": 123.9,
   "last_full_year": {
     "year": "2025",
     "projects": 182,
     "homes": 727
   },
-  "homes_since_in_force": 1466,
+  "homes_since_in_force": 1488,
   "homes_by_size": [
     {
       "size": "3",
-      "projects": 127
+      "projects": 129
     },
     {
       "size": "4",
-      "projects": 149
+      "projects": 153
     },
     {
       "size": "5",
@@ -305,8 +305,8 @@
     },
     {
       "year": "2026",
-      "projects": 168,
-      "running_total": 381
+      "projects": 174,
+      "running_total": 387
     }
   ],
   "project_months": [
@@ -428,13 +428,13 @@
     },
     {
       "month": "2026-11",
-      "projects": 17
+      "projects": 23
     }
   ],
   "project_rule": {
     "num_gap": 4,
     "day_gap": 120,
-    "known_projects": 101,
+    "known_projects": 102,
     "precision": 1.0,
     "recall": 0.882
   },
@@ -444,6 +444,24 @@
     "The Tyee"
   ],
   "news": [
+    {
+      "title": "City of Vancouver beats annual housing completion target, as new Conservative provincial government prepares to scrap BC NDP rules",
+      "url": "https://dailyhive.com/urbanized/vancouver-annual-housing-completion-targets-november-2026",
+      "outlet": "Daily Hive",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "B.C. government moves to end battery-electric vehicle sales quota and scrap CleanBC building and industrial policies",
+      "url": "https://dailyhive.com/urbanized/bc-government-battery-electric-vehicle-sales-mandate-cleanbc-repeal-2026",
+      "outlet": "Daily Hive",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "B.C. government's housing policies overhaul restores municipal control, lowers costs",
+      "url": "https://dailyhive.com/urbanized/bc-government-housing-directives-mandate-conservative-november-2026",
+      "outlet": "Daily Hive",
+      "date": "2026-11-25"
+    },
     {
       "title": "B.C. Conservatives give two ministers housing roles as NDP and Greens criticize shakeup",
       "url": "https://dailyhive.com/urbanized/cathie-ounsted-zeeshan-wahal-bc-housing-ministers-cabinet",
