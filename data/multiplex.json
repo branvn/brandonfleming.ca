@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "source": "City of Vancouver open data, issued building permits",
   "source_url": "https://opendata.vancouver.ca/explore/dataset/issued-building-permits/",
   "in_force": "2023-10-17",
   "filter": "typeofwork = 'New Building' AND search(projectdescription, \"multiplex\")",
-  "total_since_in_force": 675,
-  "per_year": 216.1,
+  "total_since_in_force": 682,
+  "per_year": 217.0,
   "city_expectation_per_year": 150,
   "first_permit_month": "2024-06",
   "years": [
@@ -39,7 +39,7 @@
     },
     {
       "year": "2026",
-      "permits": 287
+      "permits": 294
     }
   ],
   "months": [
@@ -162,16 +162,20 @@
     {
       "month": "2026-11",
       "permits": 41
+    },
+    {
+      "month": "2026-12",
+      "permits": 7
     }
   ],
   "areas": [
     {
       "area": "Hastings-Sunrise",
-      "permits": 111
+      "permits": 112
     },
     {
       "area": "Kensington-Cedar Cottage",
-      "permits": 66
+      "permits": 68
     },
     {
       "area": "Kerrisdale",
@@ -179,11 +183,15 @@
     },
     {
       "area": "Dunbar-Southlands",
-      "permits": 54
+      "permits": 56
     },
     {
       "area": "Renfrew-Collingwood",
       "permits": 45
+    },
+    {
+      "area": "Victoria-Fraserview",
+      "permits": 44
     },
     {
       "area": "Arbutus Ridge",
@@ -191,10 +199,6 @@
     },
     {
       "area": "Sunset",
-      "permits": 42
-    },
-    {
-      "area": "Victoria-Fraserview",
       "permits": 42
     },
     {
@@ -234,22 +238,22 @@
       "permits": 3
     }
   ],
-  "projects_since_in_force": 387,
-  "projects_per_year": 123.9,
+  "projects_since_in_force": 391,
+  "projects_per_year": 124.4,
   "last_full_year": {
     "year": "2025",
     "projects": 182,
     "homes": 727
   },
-  "homes_since_in_force": 1488,
+  "homes_since_in_force": 1503,
   "homes_by_size": [
     {
       "size": "3",
-      "projects": 129
+      "projects": 130
     },
     {
       "size": "4",
-      "projects": 153
+      "projects": 156
     },
     {
       "size": "5",
@@ -305,8 +309,8 @@
     },
     {
       "year": "2026",
-      "projects": 174,
-      "running_total": 387
+      "projects": 178,
+      "running_total": 391
     }
   ],
   "project_months": [
@@ -429,6 +433,10 @@
     {
       "month": "2026-11",
       "projects": 23
+    },
+    {
+      "month": "2026-12",
+      "projects": 4
     }
   ],
   "project_rule": {

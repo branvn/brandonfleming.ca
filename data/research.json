@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "source": "OpenAlex",
   "papers": [
+    {
+      "title": "Housing Hoarding Against the Heirs: Middle‐Class Fracture, Crisis of Legitimacy, and Minneapolis's Urban Interregnum",
+      "authors": "Jain and Nicholls",
+      "journal": "Antipode",
+      "date": "2026-12-06",
+      "url": "https://doi.org/10.1111/anti.70245"
+    },
     {
       "title": "Wealth, homeownership, and land use regulatory changes",
       "authors": "Gil et al.",
@@ -78,13 +85,6 @@
       "journal": "Urban Policy and Research",
       "date": "2026-04-22",
       "url": "https://doi.org/10.1080/08111146.2026.2656667"
-    },
-    {
-      "title": "How Does Upzoning Impact Residential Mobility Among Low-Income Households? Evidence from New York City",
-      "authors": "Davis et al.",
-      "journal": "Housing Policy Debate",
-      "date": "2026-04-16",
-      "url": "https://doi.org/10.1080/10511482.2026.2649483"
     }
   ]
 }
